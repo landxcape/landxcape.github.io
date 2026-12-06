@@ -1855,7 +1855,7 @@ go_router
 google_fonts
 google_maps_flutter
 google_maps_flutter_android
-google_maps_flutter_ios
+google_maps_flutter_ios_sdk9
 google_maps_flutter_platform_interface
 listen
 material_ui
@@ -4991,7 +4991,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 flutter_bloc
 
 The MIT License (MIT)
-Copyright (c) 2025 Felix Angelov
+Copyright (c) 2026 Felix Angelov
 
 Permission is hereby granted, free of charge, to any person
 obtaining a copy of this software and associated documentation

@@ -58,7 +58,7 @@
   - [`biometric_secure_vault`](https://pub.dev/packages/biometric_secure_vault)
 
 ### 4. Real-Time Delivery Logistics & Dispatch Engine // Dynamic Technosoft
-- **Scale**: Enterprise delivery routing and courier tracking across urban corridors.
+- **Scale**: Commercial delivery routing and courier tracking across urban corridors.
 - **Architecture**:
   - Feature-First Clean Architecture scaffolding enforcing unidirectional data flow.
   - Unidirectional BLoC state streams managing live order dispatch and GPS coordinate updates.
@@ -108,8 +108,8 @@ All packages are maintained under publisher `shakyapurna.com.np` on pub.dev:
    - *pub.dev Registry*: https://pub.dev/packages/clean_feature_arch
    - *Interactive Lab*: https://shakyapurna.com.np/lab/clean_feature_arch
    - *Source Repository*: https://github.com/landxcape/clean_feature_arch
-   - *Description*: Feature-first Clean Architecture scaffolding toolkit and CLI with Dart 3 enforcement rules, layer boundaries, and boilerplate generators.
-   - *Target*: Standardized enterprise Flutter codebase architecture.
+   - *Description*: Feature-first Clean Architecture CLI and Dart 3.13+ Analysis Server plugin with modular DI, `repository_kit` wiring, and 5 architectural lint rules.
+   - *Target*: Standardized multi-module Flutter codebase architecture.
 
 7. **[`nbody_sim_core`](https://pub.dev/packages/nbody_sim_core)**
    - *pub.dev Registry*: https://pub.dev/packages/nbody_sim_core
