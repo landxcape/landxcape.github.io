@@ -4,7 +4,7 @@
 
 - **Location**: Kathmandu, Nepal
 - **Education**: Nepal Engineering College
-- **Website**: https://shakyapurna.com.np
+- **Website**: https://shakyapurna.com.np/
 - **GitHub**: https://github.com/landxcape
 - **LinkedIn**: https://linkedin.com/in/purnashakya
 - **pub.dev Publisher**: https://pub.dev/publishers/shakyapurna.com.np/packages
@@ -183,12 +183,11 @@ The web platform features interactive executable developer sandboxes running cli
 
 ## 05 // Site Navigation & URL Structure
 
-- `https://shakyapurna.com.np/` — Home overview, hero terminal, live atmospheric sky
-- `https://shakyapurna.com.np/overview/` — Architectural profile, technical philosophy
+- `https://shakyapurna.com.np/` — Home overview, architectural profile, hero terminal, live atmospheric sky
 - `https://shakyapurna.com.np/systems/` — Commercial systems case studies
 - `https://shakyapurna.com.np/packages/` — Open-source package registry
 - `https://shakyapurna.com.np/tools/` — CLI developer tools & Homebrew formulas
 - `https://shakyapurna.com.np/lab/` — Interactive Package Lab workbench
-- `https://shakyapurna.com.np/lab/:id` — Direct package workbench module
+- `https://shakyapurna.com.np/lab/:id/` — Direct package workbench module
 - `https://shakyapurna.com.np/resume.pdf` — Downloadable PDF resume
 - `https://shakyapurna.com.np/llms.txt` — This plain-text AI specification

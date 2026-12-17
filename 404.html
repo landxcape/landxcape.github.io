@@ -34,6 +34,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="robots" content="noindex">
   <meta name="description" content="Senior Flutter Engineer based in Kathmandu, Nepal. Developing primarily in Flutter and Dart across offline-first architectures, mobile systems, and open-source packages.">
   <meta name="theme-color" content="#0B0D0E" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ECE7DF" media="(prefers-color-scheme: light)">
@@ -172,7 +173,7 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Overview",
-            "item": "https://shakyapurna.com.np/overview/"
+            "item": "https://shakyapurna.com.np/"
           },
           {
             "@type": "ListItem",
@@ -526,14 +527,6 @@
       margin: 28px 0;
     }
 
-    noscript #app-loader {
-      display: none !important;
-    }
-
-    noscript html, noscript body {
-      overflow: auto !important;
-    }
-
     #app-loader {
       position: fixed;
       top: 0;
@@ -848,6 +841,7 @@
         <span class="metric-pill">4 Command-Line Tools</span>
         <span class="metric-pill">5+ Years Experience</span>
       </p>
+      <nav aria-label="Portfolio sections"><a href="https://shakyapurna.com.np/">Overview</a> | <a href="https://shakyapurna.com.np/systems/">Systems</a> | <a href="https://shakyapurna.com.np/packages/">Packages</a> | <a href="https://shakyapurna.com.np/tools/">Tools</a> | <a href="https://shakyapurna.com.np/lab/">Package Lab</a></nav>
     </header>
 
     <div class="notice-box">
@@ -884,7 +878,7 @@
           </p>
           <p>Autonomous digital signage and infotainment systems operating on commercial passenger transit buses.</p>
           <p><strong>Problem &amp; Constraints:</strong> Harsh onboard vehicular operating environments characterized by abrupt engine power cuts, frequent cellular dead zones along mountain highways, and severe thermal throttling on low-cost Android hardware.</p>
-          <p><strong>Solution &amp; Architecture:</strong> Implemented a resilient offline-first SQLite state machine with durable priority task queues, cryptographic lease verification, and atomic file swaps. Rewrote cryptographic RSA verification in Kotlin via Android platform channels, reducing startup validation time from 15s down to 150ms (a 99% latency reduction).</p>
+          <p><strong>Solution &amp; Architecture:</strong> Implemented a resilient offline-first SQLite state machine with durable priority task queues, cryptographic lease verification, and atomic file swaps. Accelerated cryptographic RSA verification in native Rust/C via <code>dart:ffi</code>, reducing startup validation time from 15s down to 150ms (a 99% latency reduction).</p>
           <p><em>Extracted Open Source Packages:</em> <a href="https://pub.dev/packages/resumable_downloader">resumable_downloader</a>, <a href="https://pub.dev/packages/ffr_crypto">ffr_crypto</a></p>
         </article>
 
@@ -927,7 +921,7 @@
         <article>
           <h3>Zen Grid Dynamic Wavefield Observatory</h3>
           <p>A procedural generative canvas evaluating continuous trigonometric wavefields, interactive raycasting, and coordinate crosshair telemetry across customizable grid topologies.</p>
-          <p><em>Available in the interactive workbench under experiment <code>Zen Grid Observatory</code>.</em></p>
+          <p><em>Available in the interactive workbench under <a href="https://shakyapurna.com.np/lab/zen_grid_observatory/">Zen Grid Observatory</a>.</em></p>
         </article>
 
         <article>
@@ -1006,5 +1000,11 @@
     });
   </script>
   <script src="flutter_bootstrap.js" async></script>
+  <noscript>
+    <style>
+      #app-loader { display: none !important; }
+      html, body { overflow: auto !important; height: auto !important; }
+    </style>
+  </noscript>
 </body>
 </html>
